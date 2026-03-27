@@ -1,0 +1,24 @@
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen rápido.vbprojAssemblyReference.cache
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen_rápido.Form1.resources
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen_rápido.Resources.resources
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen rápido.vbproj.GenerateResource.cache
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen rápido.vbproj.CoreCompileInputs.cache
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\bin\Debug\Examen rápido.exe.config
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\bin\Debug\Examen rápido.exe
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\bin\Debug\Examen rápido.pdb
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\bin\Debug\Examen rápido.xml
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen rápido.exe
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen rápido.xml
+C:\Users\win512\source\repos\Examen rápido\Examen rápido\obj\Debug\Examen rápido.pdb
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\bin\Debug\Examen rápido.exe.config
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\bin\Debug\Examen rápido.exe
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\bin\Debug\Examen rápido.pdb
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\bin\Debug\Examen rápido.xml
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen rápido.vbprojAssemblyReference.cache
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen_rápido.Form1.resources
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen_rápido.Resources.resources
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen rápido.vbproj.GenerateResource.cache
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen rápido.vbproj.CoreCompileInputs.cache
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen rápido.exe
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen rápido.xml
+C:\Users\ikerh\Downloads\examen-rapido-main (1)\examen-rapido-main\Examen rápido\Examen rápido\obj\Debug\Examen rápido.pdb
